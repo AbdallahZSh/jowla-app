@@ -12,7 +12,9 @@ import 'package:jowla_shop/features/products/bloc/product_event.dart';
 import 'package:jowla_shop/features/products/data/product_repository.dart';
 import 'package:jowla_shop/features/screens/product_screen.dart';
 
+import '../../cart/bloc/cart_bloc.dart';
 import '../../cart/bloc/cart_event.dart';
+import '../../cart/bloc/cart_state.dart';
 
 
 class CategoryScreen extends StatelessWidget {

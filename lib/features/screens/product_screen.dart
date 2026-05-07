@@ -23,7 +23,8 @@ import 'package:jowla_shop/features/products/bloc/product_event.dart'; // أضف
 import 'package:jowla_shop/features/products/bloc/product_state.dart';
 import 'package:jowla_shop/features/products/screens/product_details_screen.dart';
 
-import '../cart/bloc/cart_event.dart';
+import '../cart/bloc/cart_bloc.dart';
+import '../cart/bloc/cart_state.dart';
 
 
 class ProductScreen extends StatelessWidget {

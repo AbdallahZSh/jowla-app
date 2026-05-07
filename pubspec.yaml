@@ -30,7 +30,6 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-
   cupertino_icons: ^1.0.8
 
   # المكتبات المطلوبة للأسبوع الثاني - أضفها هنا
@@ -39,6 +38,14 @@ dependencies:
   equatable: ^2.0.5
   cached_network_image: ^3.3.1
   badges: ^3.1.2
+  firebase_core: ^3.1.0
+  cloud_firestore: ^5.1.0
+  get_it: ^7.7.0
+  uuid: ^4.4.0
+  shared_preferences: ^2.2.2
+  firebase_auth: ^5.3.0
+  firebase_messaging: ^15.1.0
+  firebase_storage: ^12.2.0
 
 dev_dependencies:
   flutter_test:
