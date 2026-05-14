@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "326074198952",
+    "project_id": "flutter-app-5129b",
+    "storage_bucket": "flutter-app-5129b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:326074198952:android:2006c1422f25cd7f3c4b9d",
+        "android_client_info": {
+          "package_name": "com.example.jowla_shop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzrnq69W0cRfscuuZvskzRM3C5VDC6Z_g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
